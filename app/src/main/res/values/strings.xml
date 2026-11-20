@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HS610 Bridge</string>
+    <string name="status_heading">USB transport / JNI status</string>
+    <string name="status_native">JNI load probe, pointer size: %1$s</string>
+    <string name="status_attach_intent">USB attach intent for %1$s</string>
+</resources>

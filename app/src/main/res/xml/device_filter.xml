@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Decimal IDs on purpose: vendor-id/product-id are decimal here, not hex.
+    0x256c = 9580  (UC-Logic / Huion)
+    0x0064 = 100   (HS610, confirmed via `dumpsys usb` on the retail unit)
+    0x006d = 109   (HS610, other firmware/board revision)
+  Every <usb-device> child is an OR'ed match. Only matching devices make
+  Android deliver the USB_DEVICE_ATTACHED intent to MainActivity; the app also
+  scans UsbManager.deviceList at cold start, so a missing entry here is not
+  fatal.
+
+  XML forbids a doubled hyphen inside comments, so never write a hyphen pair
+  (or a hyphen padded with spaces) anywhere in this block. Two separated
+  single hyphens are fine.
+-->
+<resources>
+    <usb-device vendor-id="9580" product-id="100" />
+    <usb-device vendor-id="9580" product-id="109" />
+</resources>
