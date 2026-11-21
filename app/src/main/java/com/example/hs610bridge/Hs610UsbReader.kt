@@ -164,6 +164,8 @@ class Hs610UsbReader(
             return false
         }
 
+        initUcLogic(conn)
+
         connection = conn
         usbInterface = intf
         endpoint = ep
@@ -234,9 +236,10 @@ class Hs610UsbReader(
 
                 if (n > 0) {
                     emptyStreak = 0
-                    val data = buffer.copyOf(n)
-                    Log.d(TAG, "raw[$n] ${toHex(data, n)}")
-                    listener?.onRawReport(SystemClock.elapsedRealtime(), data, n)
+                    if (Log.isLoggable(TAG, Log.DEBUG)) {
+                        Log.d(TAG, "raw[$n] ${toHex(buffer, n)}")
+                    }
+                    listener?.onRawReport(SystemClock.elapsedRealtime(), buffer, n)
                 } else {
                     // -1 means timeout or error; timeouts are expected while the
                     // pen is idle, so only a sustained streak is worth a report.
@@ -280,6 +283,29 @@ class Hs610UsbReader(
     }
 
     // --- helpers -----------------------------------------------------------
+
+    /**
+     * UC-Logic / Huion firmware stays in legacy mouse mode until the host
+     * reads string descriptors 0xC8, 0x64, and 0xC9. Failures are logged but
+     * do not abort openDevice().
+     */
+    private fun initUcLogic(conn: UsbDeviceConnection) {
+        val requestType = UsbConstants.USB_DIR_IN or UsbConstants.USB_TYPE_STANDARD
+        for (descIndex in UC_LOGIC_DESC_INDICES) {
+            val buffer = ByteArray(DESCRIPTOR_BUF_SIZE)
+            val value = (USB_DT_STRING shl 8) or descIndex
+            val n = conn.controlTransfer(
+                requestType,
+                USB_REQ_GET_DESCRIPTOR,
+                value,
+                USB_LANG_EN_US,
+                buffer,
+                buffer.size,
+                CONTROL_TIMEOUT_MS,
+            )
+            status("UC-Logic string desc 0x%02x -> %d".format(descIndex, n))
+        }
+    }
 
     private fun registerUsbReceiver() {
         if (receiverRegistered) return
@@ -347,6 +373,13 @@ class Hs610UsbReader(
         private const val EMPTY_STREAK_LIMIT = 25
         private const val THREAD_JOIN_MS = 500L
         private const val HEX_DIGITS = "0123456789abcdef"
+
+        private const val USB_REQ_GET_DESCRIPTOR = 0x06
+        private const val USB_DT_STRING = 0x03
+        private const val USB_LANG_EN_US = 0x0409
+        private const val DESCRIPTOR_BUF_SIZE = 256
+        private const val CONTROL_TIMEOUT_MS = 1000
+        private val UC_LOGIC_DESC_INDICES = intArrayOf(0xC8, 0x64, 0xC9)
 
         fun isTarget(device: UsbDevice): Boolean =
             device.vendorId == VENDOR_ID && device.productId in PRODUCT_IDS

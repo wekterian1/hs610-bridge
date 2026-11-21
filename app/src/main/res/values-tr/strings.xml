@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HS610 Bridge</string>
+    <string name="app_subtitle">Huion HS610 → Krita</string>
+    <string name="lang_switch_tr">TR</string>
+    <string name="lang_switch_en">EN</string>
+
+    <string name="status_card_title">Durum</string>
+    <string name="status_usb_fmt">USB: %1$s</string>
+    <string name="status_usb_attached_fmt">Bağlı (%1$04x:%2$04x)</string>
+    <string name="status_usb_waiting">Bekleniyor / HS610 bağlı değil</string>
+    <string name="status_shizuku_fmt">Shizuku: %1$s</string>
+    <string name="status_shizuku_not_running">Shizuku servisi çalışmıyor</string>
+    <string name="status_shizuku_perm_required">İzin gerekli</string>
+    <string name="status_shizuku_ready">Hazır (izin verildi)</string>
+    <string name="status_native">JNI probe: işaretçi boyutu = %1$s</string>
+    <string name="status_native_unavailable">yok</string>
+    <string name="status_attach_intent">USB bağlantı isteği: %1$s</string>
+    <string name="btn_grant_shizuku">Shizuku İzni İste</string>
+
+    <string name="rotation_title">4-Yönlü Döndürme</string>
+    <string name="rot_0">0°</string>
+    <string name="rot_90">90°</string>
+    <string name="rot_180">180°</string>
+    <string name="rot_270">270°</string>
+
+    <string name="workspace_title">Çalışma Alanı</string>
+    <string name="mapping_full_area">Tam Alan (Ekrana Esnet)</string>
+    <string name="mapping_portrait">Dikey (10:16) / Yatay (16:10)</string>
+
+    <string name="pen_tilt_title">Kalem &amp; Eğim</string>
+    <string name="pen_tilt_show">Ayarlar ▼</string>
+    <string name="pen_tilt_hide">Ayarlar ▲</string>
+    <string name="pen_pressure_enabled">Basınç Hassasiyeti</string>
+    <string name="pen_pressure_curve_label">Basınç Eğrisi</string>
+    <string name="pen_curve_soft">Yumuşak</string>
+    <string name="pen_curve_linear">Doğrusal</string>
+    <string name="pen_curve_firm">Sert</string>
+    <string name="pen_tilt_enabled">Eğim Desteği</string>
+    <string name="pen_invert_tilt_x">Eğim X Ters Çevir</string>
+    <string name="pen_invert_tilt_y">Eğim Y Ters Çevir</string>
+    <string name="pen_btn1_label">Kalem Tuşu 1</string>
+    <string name="pen_btn2_label">Kalem Tuşu 2</string>
+    <string name="pen_action_native">Yerel</string>
+    <string name="pen_action_eraser">Silgi (E)</string>
+    <string name="pen_action_picker">Renk Seçici (Ctrl)</string>
+    <string name="pen_action_undo">Geri Al (Ctrl+Z)</string>
+    <string name="pen_action_pan">Kaydır (Space)</string>
+
+    <string name="shortcuts_title">Krita Kısayolları</string>
+    <string name="overlay_switch_label">Kayan Dokunmatik Çubuk (Krita Üstü)</string>
+    <string name="ring_mode_brush">Dokunmatik Halka: Fırça Boyutu ([ / ])</string>
+    <string name="ring_mode_zoom">Dokunmatik Halka: Yakınlaştırma (Ctrl+ / Ctrl-)</string>
+    <string name="shortcuts_edit_show">Tuşları Düzenle (K1–K12) ▼</string>
+    <string name="shortcuts_edit_hide">Tuşları Düzenle (K1–K12) ▲</string>
+    <string name="shortcuts_reset">Varsayılan</string>
+    <string name="shortcut_dialog_title">K%1$d Kısayolu Düzenle</string>
+    <string name="shortcut_preset_label">Krita Hazır Kısayol</string>
+    <string name="shortcut_preset_prompt">— Hazır Kısayol Seç —</string>
+    <string name="shortcut_custom_label">Özel Kombinasyon</string>
+    <string name="shortcut_save">Kaydet</string>
+    <string name="shortcut_cancel">İptal</string>
+
+    <string name="btn_start">Köprüyü Başlat</string>
+    <string name="btn_stop">Köprüyü Durdur</string>
+
+    <string name="collapsible_show">Canlı Okuma &amp; Log (Göster) ▼</string>
+    <string name="collapsible_hide">Canlı Okuma &amp; Log (Gizle) ▲</string>
+    <string name="live_readout_fmt">X: %1$d (→ %2$.1f)  |  Y: %3$d (→ %4$.1f)\nBasınç: %5$d  |  Eğim: (%6$d, %7$d)\nTuşlar: pen=%8$s aux=0x%9$04x ring=%10$d</string>
+
+    <string name="log_shizuku_perm_result">Shizuku izin sonucu: %1$s</string>
+    <string name="perm_granted">verildi</string>
+    <string name="perm_denied">reddedildi</string>
+    <string name="log_shizuku_unavailable">Shizuku servisi bulunamadı; önce Shizuku uygulamasını açın.</string>
+    <string name="log_overlay_perm_req">Üstte gösterim izni gerekli; sistem ayarları açılıyor…</string>
+    <string name="log_overlay_perm_granted">Üstte gösterim izni verildi; kayan dokunmatik çubuk etkinleştirildi.</string>
+    <string name="log_overlay_perm_denied">Üstte gösterim izni verilmedi; kayan dokunmatik çubuk kapalı kaldı.</string>
+    <string name="log_overlay_settings_err">Üstte gösterim ayarları açılamadı: %1$s</string>
+
+    <string name="notif_channel_name">HS610 Stylus Bridge</string>
+    <string name="notif_channel_desc">Huion HS610 USB-uinput kalem servisi</string>
+    <string name="notif_title">HS610 Bridge Aktif</string>
+    <string name="notif_text">USB tablet kalem verisi yönlendiriliyor</string>
+</resources>

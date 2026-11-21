@@ -1,7 +1,84 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">HS610 Bridge</string>
-    <string name="status_heading">USB transport / JNI status</string>
-    <string name="status_native">JNI load probe, pointer size: %1$s</string>
-    <string name="status_attach_intent">USB attach intent for %1$s</string>
+    <string name="app_subtitle">Huion HS610 → Krita</string>
+    <string name="lang_switch_tr">TR</string>
+    <string name="lang_switch_en">EN</string>
+
+    <string name="status_card_title">Status</string>
+    <string name="status_usb_fmt">USB: %1$s</string>
+    <string name="status_usb_attached_fmt">Attached (%1$04x:%2$04x)</string>
+    <string name="status_usb_waiting">Waiting / No HS610 attached</string>
+    <string name="status_shizuku_fmt">Shizuku: %1$s</string>
+    <string name="status_shizuku_not_running">Shizuku service not running</string>
+    <string name="status_shizuku_perm_required">Permission required</string>
+    <string name="status_shizuku_ready">Ready (permission granted)</string>
+    <string name="status_native">JNI probe: pointer size = %1$s</string>
+    <string name="status_native_unavailable">unavailable</string>
+    <string name="status_attach_intent">USB attach intent: %1$s</string>
+    <string name="btn_grant_shizuku">Grant Shizuku Permission</string>
+
+    <string name="rotation_title">4-Way Rotation</string>
+    <string name="rot_0">0°</string>
+    <string name="rot_90">90°</string>
+    <string name="rot_180">180°</string>
+    <string name="rot_270">270°</string>
+
+    <string name="workspace_title">Workspace</string>
+    <string name="mapping_full_area">Full Area (Stretch to screen)</string>
+    <string name="mapping_portrait">Portrait (10:16) / Landscape (16:10)</string>
+
+    <string name="pen_tilt_title">Pen &amp; Tilt</string>
+    <string name="pen_tilt_show">Configure ▼</string>
+    <string name="pen_tilt_hide">Configure ▲</string>
+    <string name="pen_pressure_enabled">Pressure Sensitivity</string>
+    <string name="pen_pressure_curve_label">Pressure Curve</string>
+    <string name="pen_curve_soft">Soft</string>
+    <string name="pen_curve_linear">Linear</string>
+    <string name="pen_curve_firm">Firm</string>
+    <string name="pen_tilt_enabled">Tilt Support</string>
+    <string name="pen_invert_tilt_x">Invert Tilt X</string>
+    <string name="pen_invert_tilt_y">Invert Tilt Y</string>
+    <string name="pen_btn1_label">Pen Button 1</string>
+    <string name="pen_btn2_label">Pen Button 2</string>
+    <string name="pen_action_native">Native</string>
+    <string name="pen_action_eraser">Eraser (E)</string>
+    <string name="pen_action_picker">Color Picker (Ctrl)</string>
+    <string name="pen_action_undo">Undo (Ctrl+Z)</string>
+    <string name="pen_action_pan">Pan (Space)</string>
+
+    <string name="shortcuts_title">Krita Shortcuts</string>
+    <string name="overlay_switch_label">Floating Touch Bar (Over Krita)</string>
+    <string name="ring_mode_brush">Touch Ring: Brush Size ([ / ])</string>
+    <string name="ring_mode_zoom">Touch Ring: Zoom (Ctrl+ / Ctrl-)</string>
+    <string name="shortcuts_edit_show">Edit Keys (K1–K12) ▼</string>
+    <string name="shortcuts_edit_hide">Edit Keys (K1–K12) ▲</string>
+    <string name="shortcuts_reset">Reset</string>
+    <string name="shortcut_dialog_title">Edit K%1$d Shortcut</string>
+    <string name="shortcut_preset_label">Krita Preset</string>
+    <string name="shortcut_preset_prompt">— Select Preset —</string>
+    <string name="shortcut_custom_label">Custom Combination</string>
+    <string name="shortcut_save">Save</string>
+    <string name="shortcut_cancel">Cancel</string>
+
+    <string name="btn_start">Start Bridge</string>
+    <string name="btn_stop">Stop Bridge</string>
+
+    <string name="collapsible_show">Live Readout &amp; Log (Show) ▼</string>
+    <string name="collapsible_hide">Live Readout &amp; Log (Hide) ▲</string>
+    <string name="live_readout_fmt">X: %1$d (→ %2$.1f)  |  Y: %3$d (→ %4$.1f)\nPressure: %5$d  |  Tilt: (%6$d, %7$d)\nKeys: pen=%8$s aux=0x%9$04x ring=%10$d</string>
+
+    <string name="log_shizuku_perm_result">Shizuku permission result: %1$s</string>
+    <string name="perm_granted">granted</string>
+    <string name="perm_denied">denied</string>
+    <string name="log_shizuku_unavailable">Shizuku binder unavailable; open Shizuku app first.</string>
+    <string name="log_overlay_perm_req">Overlay permission required; opening system settings…</string>
+    <string name="log_overlay_perm_granted">Overlay permission granted; floating touch bar enabled.</string>
+    <string name="log_overlay_perm_denied">Overlay permission not granted; floating touch bar remains off.</string>
+    <string name="log_overlay_settings_err">Failed to open overlay settings: %1$s</string>
+
+    <string name="notif_channel_name">HS610 Stylus Bridge</string>
+    <string name="notif_channel_desc">Huion HS610 USB-to-uinput stylus service</string>
+    <string name="notif_title">HS610 Bridge Active</string>
+    <string name="notif_text">Forwarding USB tablet stylus events</string>
 </resources>

@@ -1,0 +1,12 @@
+.gradle/
+build/
+local.properties
+.gradle-home/
+*.log
+*.apk
+!releases/*.apk
+*.aab
+
+# The arm64 .so cannot be built by Gradle here (the Android NDK ships only
+# linux-x86_64 host tools), so the prebuilt library is a checked-in build
+# input -- ignoring it would silently produce APKs without the JNI symbol.
