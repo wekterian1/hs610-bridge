@@ -6,7 +6,8 @@
 
 ## İndir
 
-- **[Debug APK İndir (`releases/hs610-bridge.apk`)](releases/hs610-bridge.apk)**
+- **[APK İndir — Son Sürüm (`hs610-bridge.apk`)](https://github.com/wekterian1/hs610-bridge/releases/latest/download/hs610-bridge.apk)**
+- **[Sürümler (Releases) Sayfası](https://github.com/wekterian1/hs610-bridge/releases)**
 
 > **Gereksinimler:**
 > - Android 10+ (API 29+), `arm64-v8a`

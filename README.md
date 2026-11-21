@@ -6,7 +6,8 @@ A lightweight Android USB-to-`/dev/uinput` bridge for the **Huion HS610** (`256c
 
 ## Download
 
-- **[Download Debug APK (`releases/hs610-bridge.apk`)](releases/hs610-bridge.apk)**
+- **[Download APK — Latest Release (`hs610-bridge.apk`)](https://github.com/wekterian1/hs610-bridge/releases/latest/download/hs610-bridge.apk)**
+- **[Releases Page](https://github.com/wekterian1/hs610-bridge/releases)**
 
 > **Requirements:**
 > - Android 10+ (API 29+), `arm64-v8a`
